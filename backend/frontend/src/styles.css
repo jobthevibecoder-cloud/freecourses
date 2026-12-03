@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+@import '@neondatabase/auth-ui/tailwind';
+
+:root { --bg:#0b0d12; --card:#141821; --line:#232a37; --text:#e8ecf3; --mute:#8d97a8; --acc:#6ee7a8; --acc-ink:#04140c; --warn:#f5c26b; color-scheme: dark; }
+
+/* Element-level styles live in the base layer so Tailwind utilities (used by the auth screens) still win. */
+@layer base {
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, "Segoe UI", sans-serif; }
+  a { color:inherit; text-decoration:none; }
+  :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+  h1 { font-size:clamp(1.6rem, 4vw, 2.2rem); line-height:1.15; margin:0 0 8px; font-weight:800; }
+  h2 { font-size:1.2rem; margin:0; font-weight:700; }
+  p { margin:6px 0; }
+  ul { padding-left:20px; margin:8px 0; list-style:disc; }
+}
+
+.wrap { max-width:1100px; margin:0 auto; padding:0 20px; }
+.top { border-bottom:1px solid var(--line); position:sticky; top:0; background:var(--bg); z-index:5; }
+.nav { display:flex; align-items:center; gap:14px; height:60px; }
+.logo { font-weight:800; font-size:20px; margin-right:auto; }
+.logo b { color:var(--acc); }
+.navlink { color:var(--mute); }
+.navlink:hover { color:var(--text); }
+.pill { background:var(--card); border:1px solid var(--line); border-radius:99px; padding:4px 12px; font-weight:600; font-size:14px; }
+.btn { background:var(--acc); color:var(--acc-ink); border:0; border-radius:10px; padding:10px 16px; font:inherit; font-weight:700; cursor:pointer; }
+.btn.ghost { background:none; color:var(--text); border:1px solid var(--line); }
+.btn:disabled { opacity:.55; cursor:default; }
+.field { width:100%; background:var(--card); border:1px solid var(--line); color:var(--text); border-radius:10px; padding:11px 12px; font:inherit; }
+.search { max-width:520px; margin:12px 0 4px; }
+.mute { color:var(--mute); font-size:14px; }
+.warn { color:var(--warn); font-size:13px; margin:4px 0 8px; }
+.err { color:#ff8a8a; margin:8px 0 0; }
+.goal { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+.between { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-top:20px; }
+
+.chips { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; }
+.chip { border:1px solid var(--line); background:none; color:var(--text); border-radius:99px; padding:6px 14px; cursor:pointer; font:inherit; }
+.chip.on { background:var(--acc); color:var(--acc-ink); border-color:var(--acc); }
+
+.shelf { margin:28px 0; }
+.shelf-head { display:flex; justify-content:space-between; align-items:baseline; }
+.row { display:flex; gap:14px; overflow-x:auto; padding:10px 2px 14px; scroll-snap-type:x proximity; scrollbar-width:thin; }
+.row .card { flex:0 0 240px; scroll-snap-align:start; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:16px; margin-top:16px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; transition:transform .15s, border-color .15s; display:block; }
+.card:hover { transform:translateY(-3px); border-color:var(--acc); }
+.card img { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:var(--line); }
+.card .body { padding:10px 14px 14px; }
+.card .body b { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+
+.player { display:grid; grid-template-columns:1fr 340px; gap:20px; margin-top:16px; }
+.video { aspect-ratio:16/9; width:100%; border:0; border-radius:14px; background:#000; }
+.lesson-title { margin:14px 0 10px; }
+.list { background:var(--card); border:1px solid var(--line); border-radius:14px; max-height:70vh; overflow:auto; }
+.list button { display:flex; gap:10px; width:100%; text-align:left; background:none; border:0; border-bottom:1px solid var(--line); color:var(--text); padding:12px 14px; cursor:pointer; font:inherit; }
+.list button.cur { background:#1b2230; }
+.focus .player { grid-template-columns:1fr; }
+.focus .list { display:none; }
+.bar { height:8px; background:var(--line); border-radius:9px; overflow:hidden; margin:10px 0; }
+.bar i { display:block; height:100%; background:var(--acc); transition:width .4s; }
+.win-banner { background:var(--card); border:1px solid var(--acc); border-radius:12px; padding:12px 14px; }
+
+.toast { position:fixed; left:50%; bottom:24px; transform:translateX(-50%); background:var(--acc); color:var(--acc-ink); border-radius:14px; padding:12px 18px; display:flex; gap:14px; flex-wrap:wrap; font-weight:700; box-shadow:0 10px 30px #0008; animation:pop .35s ease-out; z-index:10; }
+@keyframes pop { from { transform:translate(-50%, 20px) scale(.9); opacity:0; } to { transform:translate(-50%, 0) scale(1); opacity:1; } }
+
+form.auth { max-width:400px; margin:50px auto; display:grid; gap:14px; }
+form.auth label { display:grid; gap:6px; font-size:14px; color:var(--mute); }
+form.auth label.check { display:flex; align-items:center; gap:10px; color:var(--text); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:14px; margin:16px 0; }
+.stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; }
+.stat b { font-size:30px; display:block; }
+.badges { display:grid; grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:12px; margin:12px 0 24px; }
+.badge { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px; display:grid; gap:2px; text-align:center; opacity:.4; filter:grayscale(1); }
+.badge.on { opacity:1; filter:none; border-color:var(--acc); }
+.badge span { font-size:28px; }
+.board { width:100%; border-collapse:collapse; max-width:560px; }
+.board td { padding:10px 8px; border-bottom:1px solid var(--line); }
+.board tr.you { background:#1b2230; }
+
+.cert { border:2px solid var(--acc); border-radius:16px; padding:48px 24px; text-align:center; margin:40px auto; max-width:700px; }
+@media (max-width:800px) { .player { grid-template-columns:1fr; } .row .card { flex-basis:200px; } }
+@media (prefers-reduced-motion:reduce) { *, .toast { transition:none !important; animation:none !important; } }
+@media print { .top, .noprint { display:none; } body { background:#fff; color:#000; } }

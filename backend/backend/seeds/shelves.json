@@ -1,0 +1,20 @@
+[
+  { "slug": "animation", "emoji": "🎬", "title": "Animation & 3D", "blurb": "Blender, 2D, motion graphics and character work." },
+  { "slug": "game-dev", "emoji": "🎮", "title": "Game Dev", "blurb": "Build games in Unity, Godot, Unreal and more." },
+  { "slug": "ai-data", "emoji": "🤖", "title": "AI & Data", "blurb": "Prompting, machine learning, analytics and automation." },
+  { "slug": "coding", "emoji": "💻", "title": "Coding Languages", "blurb": "Pick a language and write your first program." },
+  { "slug": "web", "emoji": "🌐", "title": "Web Development", "blurb": "Frontend, backend and full-stack frameworks." },
+  { "slug": "cybersecurity", "emoji": "🛡️", "title": "Cybersecurity", "blurb": "Defend systems and learn how attacks work." },
+  { "slug": "design", "emoji": "🎨", "title": "Design & Video", "blurb": "UI/UX, graphics and video editing." },
+  { "slug": "day-trading", "emoji": "📈", "title": "Day Trading", "blurb": "Charts, price action and risk control.", "warning": "Educational only, not financial advice. Most day traders lose money. Never trade money you cannot afford to lose." },
+  { "slug": "crypto-mining", "emoji": "⛏️", "title": "Crypto Mining", "blurb": "How mining works, from hardware to profitability.", "warning": "Profit depends on electricity cost and hardware prices. Do the maths first and avoid 'cloud mining' promises." },
+  { "slug": "crypto", "emoji": "🪙", "title": "Crypto & Web3", "blurb": "Blockchain basics, wallets, DeFi and smart contracts.", "warning": "Educational only. Crypto is volatile and scams are common." },
+  { "slug": "money", "emoji": "💰", "title": "Money & Investing", "blurb": "Personal finance, investing and accounting basics.", "warning": "Educational only, not financial advice." },
+  { "slug": "business", "emoji": "📣", "title": "Marketing & Business", "blurb": "Grow an audience, sell online, start something." },
+  { "slug": "devops", "emoji": "☁️", "title": "Cloud & DevOps", "blurb": "Linux, Docker, Kubernetes and the big clouds." },
+  { "slug": "computer-science", "emoji": "🧠", "title": "Computer Science", "blurb": "The foundations behind every programmer." },
+  { "slug": "databases", "emoji": "🗄️", "title": "Databases", "blurb": "SQL and NoSQL from scratch." },
+  { "slug": "mobile", "emoji": "📱", "title": "Mobile Apps", "blurb": "Android, iOS and cross-platform." },
+  { "slug": "electronics", "emoji": "🔌", "title": "Electronics & IoT", "blurb": "Arduino, Raspberry Pi, robotics and 3D printing." },
+  { "slug": "career", "emoji": "🚀", "title": "Career & Skills", "blurb": "Learn how to learn, freelance and get hired." }
+]

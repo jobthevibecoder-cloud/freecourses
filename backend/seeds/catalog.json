@@ -1,0 +1,8 @@
+[
+  { "slug": "python-full-course", "tag": "coding", "level": "beginner", "query": "python full course for beginners" },
+  { "slug": "javascript-full-course", "tag": "coding", "level": "beginner", "query": "javascript full course for beginners" },
+  { "slug": "sql-full-course", "tag": "databases", "level": "beginner", "query": "sql full course for beginners" },
+  { "slug": "cybersecurity-fundamentals", "tag": "cybersecurity", "level": "beginner", "query": "cyber security full course beginners" },
+  { "slug": "blender-beginner-animation", "tag": "animation", "level": "beginner", "query": "blender animation beginner course" },
+  { "slug": "git-and-github", "tag": "tools", "level": "beginner", "query": "git and github full course" }
+]

@@ -1,8 +1,44 @@
 [
-  { "slug": "python-full-course", "tag": "coding", "level": "beginner", "query": "python full course for beginners" },
-  { "slug": "javascript-full-course", "tag": "coding", "level": "beginner", "query": "javascript full course for beginners" },
-  { "slug": "sql-full-course", "tag": "databases", "level": "beginner", "query": "sql full course for beginners" },
-  { "slug": "cybersecurity-fundamentals", "tag": "cybersecurity", "level": "beginner", "query": "cyber security full course beginners" },
-  { "slug": "blender-beginner-animation", "tag": "animation", "level": "beginner", "query": "blender animation beginner course" },
-  { "slug": "git-and-github", "tag": "tools", "level": "beginner", "query": "git and github full course" }
+  {
+    "slug": "python-full-course",
+    "tag": "coding",
+    "level": "beginner",
+    "query": "python full course for beginners",
+    "playlistId": "PLsyeobzWxl7poL9JTVyndKe62ieoN-MZ3"
+  },
+  {
+    "slug": "javascript-full-course",
+    "tag": "coding",
+    "level": "beginner",
+    "query": "javascript full course for beginners",
+    "playlistId": "PLZPZq0r_RZOO1zkgO4bIdfuLpizCeHYKv"
+  },
+  {
+    "slug": "sql-full-course",
+    "tag": "databases",
+    "level": "beginner",
+    "query": "sql full course for beginners",
+    "playlistId": "PL9ooVrP1hQOG6DQnOD6ujdCEchaqADfCU"
+  },
+  {
+    "slug": "cybersecurity-fundamentals",
+    "tag": "cybersecurity",
+    "level": "beginner",
+    "query": "cyber security full course beginners",
+    "playlistId": "PL9ooVrP1hQOGPQVeapGsJCktzIO4DtI4_"
+  },
+  {
+    "slug": "blender-beginner-animation",
+    "tag": "animation",
+    "level": "beginner",
+    "query": "blender animation beginner course",
+    "playlistId": "PLcaQc6eQjXCxFhrsFWWemTkxAWwAmbxzi"
+  },
+  {
+    "slug": "git-and-github",
+    "tag": "tools",
+    "level": "beginner",
+    "query": "git and github full course",
+    "playlistId": "PLbtI3_MArDOlJ4036mWiUKaQToUS8MZVu"
+  }
 ]

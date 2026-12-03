@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "python-full-course",
+    "tag": "coding",
+    "level": "beginner",
+    "playlistUrl": "https://www.youtube.com/playlist?list=PASTE_PLAYLIST_ID_HERE"
+  },
+  {
+    "slug": "my-web-security-path",
+    "title": "Web Security Starter Path",
+    "description": "Hand-picked videos from several channels.",
+    "tag": "cybersecurity",
+    "level": "beginner",
+    "videoUrls": [
+      "https://www.youtube.com/watch?v=VIDEO_ID_1",
+      "https://youtu.be/VIDEO_ID_2",
+      "https://www.youtube.com/watch?v=VIDEO_ID_3"
+    ]
+  },
+  {
+    "slug": "git-and-github",
+    "tag": "tools",
+    "level": "beginner",
+    "query": "git and github full course"
+  }
+]

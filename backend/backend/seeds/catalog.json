@@ -1,26 +1,434 @@
 [
-  {
-    "slug": "python-full-course",
-    "tag": "coding",
-    "level": "beginner",
-    "playlistUrl": "https://www.youtube.com/playlist?list=PASTE_PLAYLIST_ID_HERE"
-  },
-  {
-    "slug": "my-web-security-path",
-    "title": "Web Security Starter Path",
-    "description": "Hand-picked videos from several channels.",
-    "tag": "cybersecurity",
-    "level": "beginner",
-    "videoUrls": [
-      "https://www.youtube.com/watch?v=VIDEO_ID_1",
-      "https://youtu.be/VIDEO_ID_2",
-      "https://www.youtube.com/watch?v=VIDEO_ID_3"
-    ]
-  },
-  {
-    "slug": "git-and-github",
-    "tag": "tools",
-    "level": "beginner",
-    "query": "git and github full course"
-  }
+    {
+        "slug":  "python-full-course",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "python full course for beginners"
+    },
+    {
+        "slug":  "javascript-full-course",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "javascript full course for beginners"
+    },
+    {
+        "slug":  "typescript-course",
+        "tag":  "coding",
+        "level":  "intermediate",
+        "query":  "typescript full course"
+    },
+    {
+        "slug":  "java-full-course",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "java programming full course"
+    },
+    {
+        "slug":  "c-programming",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "c programming full course"
+    },
+    {
+        "slug":  "cpp-programming",
+        "tag":  "coding",
+        "level":  "intermediate",
+        "query":  "c++ full course"
+    },
+    {
+        "slug":  "csharp-dotnet",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "c# full course for beginners"
+    },
+    {
+        "slug":  "go-programming",
+        "tag":  "coding",
+        "level":  "intermediate",
+        "query":  "golang full course"
+    },
+    {
+        "slug":  "rust-programming",
+        "tag":  "coding",
+        "level":  "intermediate",
+        "query":  "rust programming full course"
+    },
+    {
+        "slug":  "php-full-course",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "php full course"
+    },
+    {
+        "slug":  "kotlin-course",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "kotlin full course"
+    },
+    {
+        "slug":  "bash-scripting",
+        "tag":  "coding",
+        "level":  "beginner",
+        "query":  "bash shell scripting full course"
+    },
+    {
+        "slug":  "html-css",
+        "tag":  "web",
+        "level":  "beginner",
+        "query":  "html and css full course"
+    },
+    {
+        "slug":  "react-course",
+        "tag":  "web",
+        "level":  "beginner",
+        "query":  "react js full course"
+    },
+    {
+        "slug":  "nextjs-course",
+        "tag":  "web",
+        "level":  "intermediate",
+        "query":  "next.js full course"
+    },
+    {
+        "slug":  "vuejs-course",
+        "tag":  "web",
+        "level":  "beginner",
+        "query":  "vue.js full course"
+    },
+    {
+        "slug":  "tailwind-css",
+        "tag":  "web",
+        "level":  "beginner",
+        "query":  "tailwind css full course"
+    },
+    {
+        "slug":  "nodejs-express",
+        "tag":  "web",
+        "level":  "intermediate",
+        "query":  "node.js express full course"
+    },
+    {
+        "slug":  "django-course",
+        "tag":  "web",
+        "level":  "intermediate",
+        "query":  "django full course"
+    },
+    {
+        "slug":  "fastapi-course",
+        "tag":  "web",
+        "level":  "intermediate",
+        "query":  "fastapi full course"
+    },
+    {
+        "slug":  "cs50-intro",
+        "tag":  "computer-science",
+        "level":  "beginner",
+        "query":  "CS50 introduction to computer science"
+    },
+    {
+        "slug":  "data-structures-algorithms",
+        "tag":  "computer-science",
+        "level":  "intermediate",
+        "query":  "data structures and algorithms full course"
+    },
+    {
+        "slug":  "system-design",
+        "tag":  "computer-science",
+        "level":  "advanced",
+        "query":  "system design course"
+    },
+    {
+        "slug":  "operating-systems",
+        "tag":  "computer-science",
+        "level":  "intermediate",
+        "query":  "operating systems course"
+    },
+    {
+        "slug":  "computer-networking",
+        "tag":  "computer-science",
+        "level":  "beginner",
+        "query":  "computer networking full course"
+    },
+    {
+        "slug":  "sql-full-course",
+        "tag":  "databases",
+        "level":  "beginner",
+        "query":  "sql full course for beginners"
+    },
+    {
+        "slug":  "postgresql-course",
+        "tag":  "databases",
+        "level":  "intermediate",
+        "query":  "postgresql full course"
+    },
+    {
+        "slug":  "mongodb-course",
+        "tag":  "databases",
+        "level":  "beginner",
+        "query":  "mongodb full course"
+    },
+    {
+        "slug":  "redis-course",
+        "tag":  "databases",
+        "level":  "intermediate",
+        "query":  "redis crash course"
+    },
+    {
+        "slug":  "git-and-github",
+        "tag":  "devops",
+        "level":  "beginner",
+        "query":  "git and github full course"
+    },
+    {
+        "slug":  "linux-basics",
+        "tag":  "devops",
+        "level":  "beginner",
+        "query":  "linux for beginners full course"
+    },
+    {
+        "slug":  "docker-course",
+        "tag":  "devops",
+        "level":  "beginner",
+        "query":  "docker full course"
+    },
+    {
+        "slug":  "kubernetes-course",
+        "tag":  "devops",
+        "level":  "intermediate",
+        "query":  "kubernetes full course"
+    },
+    {
+        "slug":  "aws-cloud",
+        "tag":  "devops",
+        "level":  "beginner",
+        "query":  "aws cloud practitioner full course"
+    },
+    {
+        "slug":  "terraform-course",
+        "tag":  "devops",
+        "level":  "intermediate",
+        "query":  "terraform full course"
+    },
+    {
+        "slug":  "github-actions-ci-cd",
+        "tag":  "devops",
+        "level":  "intermediate",
+        "query":  "github actions ci cd course"
+    },
+    {
+        "slug":  "cybersecurity-fundamentals",
+        "tag":  "cybersecurity",
+        "level":  "beginner",
+        "query":  "cyber security full course beginners"
+    },
+    {
+        "slug":  "ethical-hacking",
+        "tag":  "cybersecurity",
+        "level":  "beginner",
+        "query":  "ethical hacking full course"
+    },
+    {
+        "slug":  "kali-linux",
+        "tag":  "cybersecurity",
+        "level":  "beginner",
+        "query":  "kali linux tutorial full course"
+    },
+    {
+        "slug":  "comptia-network-plus",
+        "tag":  "cybersecurity",
+        "level":  "beginner",
+        "query":  "comptia network+ full course"
+    },
+    {
+        "slug":  "comptia-security-plus",
+        "tag":  "cybersecurity",
+        "level":  "intermediate",
+        "query":  "comptia security+ full course"
+    },
+    {
+        "slug":  "web-app-pentesting",
+        "tag":  "cybersecurity",
+        "level":  "intermediate",
+        "query":  "web application penetration testing course"
+    },
+    {
+        "slug":  "bug-bounty",
+        "tag":  "cybersecurity",
+        "level":  "intermediate",
+        "query":  "bug bounty hunting course"
+    },
+    {
+        "slug":  "machine-learning",
+        "tag":  "ai-data",
+        "level":  "intermediate",
+        "query":  "machine learning full course"
+    },
+    {
+        "slug":  "deep-learning",
+        "tag":  "ai-data",
+        "level":  "intermediate",
+        "query":  "deep learning neural networks course"
+    },
+    {
+        "slug":  "llm-generative-ai",
+        "tag":  "ai-data",
+        "level":  "intermediate",
+        "query":  "large language models generative ai course"
+    },
+    {
+        "slug":  "data-analysis-python",
+        "tag":  "ai-data",
+        "level":  "beginner",
+        "query":  "pandas numpy data analysis full course"
+    },
+    {
+        "slug":  "data-science",
+        "tag":  "ai-data",
+        "level":  "beginner",
+        "query":  "data science full course"
+    },
+    {
+        "slug":  "power-bi",
+        "tag":  "ai-data",
+        "level":  "beginner",
+        "query":  "power bi full course"
+    },
+    {
+        "slug":  "excel-full-course",
+        "tag":  "ai-data",
+        "level":  "beginner",
+        "query":  "excel full course"
+    },
+    {
+        "slug":  "statistics-basics",
+        "tag":  "ai-data",
+        "level":  "beginner",
+        "query":  "statistics for data science course"
+    },
+    {
+        "slug":  "flutter-course",
+        "tag":  "mobile",
+        "level":  "beginner",
+        "query":  "flutter full course"
+    },
+    {
+        "slug":  "react-native-course",
+        "tag":  "mobile",
+        "level":  "intermediate",
+        "query":  "react native full course"
+    },
+    {
+        "slug":  "swiftui-course",
+        "tag":  "mobile",
+        "level":  "beginner",
+        "query":  "swiftui full course"
+    },
+    {
+        "slug":  "unity-beginner",
+        "tag":  "game-dev",
+        "level":  "beginner",
+        "query":  "unity game development beginner course"
+    },
+    {
+        "slug":  "godot-game-dev",
+        "tag":  "game-dev",
+        "level":  "beginner",
+        "query":  "godot game engine full course"
+    },
+    {
+        "slug":  "unreal-engine-5",
+        "tag":  "game-dev",
+        "level":  "intermediate",
+        "query":  "unreal engine 5 beginner course"
+    },
+    {
+        "slug":  "blender-beginner-animation",
+        "tag":  "animation",
+        "level":  "beginner",
+        "query":  "blender beginner animation course"
+    },
+    {
+        "slug":  "blender-character-animation",
+        "tag":  "animation",
+        "level":  "intermediate",
+        "query":  "blender character animation course"
+    },
+    {
+        "slug":  "2d-animation",
+        "tag":  "animation",
+        "level":  "beginner",
+        "query":  "2d animation for beginners course"
+    },
+    {
+        "slug":  "after-effects",
+        "tag":  "animation",
+        "level":  "beginner",
+        "query":  "after effects full course"
+    },
+    {
+        "slug":  "figma-ui-ux",
+        "tag":  "design",
+        "level":  "beginner",
+        "query":  "figma ui ux design course"
+    },
+    {
+        "slug":  "photoshop-basics",
+        "tag":  "design",
+        "level":  "beginner",
+        "query":  "photoshop full course"
+    },
+    {
+        "slug":  "davinci-resolve",
+        "tag":  "design",
+        "level":  "beginner",
+        "query":  "davinci resolve video editing course"
+    },
+    {
+        "slug":  "graphic-design-basics",
+        "tag":  "design",
+        "level":  "beginner",
+        "query":  "graphic design basics course"
+    },
+    {
+        "slug":  "arduino-course",
+        "tag":  "electronics",
+        "level":  "beginner",
+        "query":  "arduino full course"
+    },
+    {
+        "slug":  "raspberry-pi",
+        "tag":  "electronics",
+        "level":  "beginner",
+        "query":  "raspberry pi beginner course"
+    },
+    {
+        "slug":  "esp32-iot",
+        "tag":  "electronics",
+        "level":  "intermediate",
+        "query":  "esp32 iot course"
+    },
+    {
+        "slug":  "open-source-contribution",
+        "tag":  "career",
+        "level":  "beginner",
+        "query":  "how to contribute to open source course"
+    },
+    {
+        "slug":  "technical-interview-prep",
+        "tag":  "career",
+        "level":  "intermediate",
+        "query":  "coding interview preparation course"
+    },
+    {
+        "slug":  "digital-marketing",
+        "tag":  "business",
+        "level":  "beginner",
+        "query":  "digital marketing full course"
+    },
+    {
+        "slug":  "blockchain-solidity",
+        "tag":  "web3",
+        "level":  "intermediate",
+        "query":  "solidity smart contract full course"
+    }
 ]

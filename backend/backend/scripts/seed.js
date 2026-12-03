@@ -42,8 +42,9 @@ const catalog = JSON.parse(fs.readFileSync(CATALOG, 'utf8'));
 for (const c of catalog) {
   if (c.playlistUrl && !c.playlistId) c.playlistId = listId(c.playlistUrl);
   if (!c.playlistId && !c.videoUrls && c.query) {
+    if (units + 100 > 8000) { console.warn('Search budget reached; run seed again tomorrow'); break; }
     const d = await yt('search', 100, { part: 'snippet', type: 'playlist', q: c.query, maxResults: 1 });
-    c.playlistId = d.items?.[0]?.id?.playlistId;
+    c.playlistId = d.items?.[0]?.id?.playlistId; fs.writeFileSync(CATALOG, JSON.stringify(catalog, null, 2));
     console.log(`resolved "${c.query}" -> ${c.playlistId}  (review this pick!)`);
   }
 }

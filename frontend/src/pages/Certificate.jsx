@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams } from 'react-router';
 import { api } from '../api.js';
 
 export default function Certificate() {
@@ -7,18 +7,23 @@ export default function Certificate() {
   const [c, setC] = useState(null);
   useEffect(() => { api.get(`/certificates/${id}`).then(setC).catch(() => setC(false)); }, [id]);
 
-  if (c === false) return <p>Certificate not found.</p>;
-  if (!c) return <p className="mute">Loading…</p>;
+  if (c === false) return <p>We could not find that certificate.</p>;
+  if (!c) return <p>Fetching the certificate…</p>;
   return (
     <>
-      <div className="cert">
-        <p className="mute">freeCourses certificate of completion</p>
-        <h1>{c.name}</h1>
-        <p>has completed</p>
-        <h2>{c.course}</h2>
-        <p className="mute">Issued {new Date(c.issued_at).toLocaleDateString()} · ID {c.id}</p>
-      </div>
-      <p style={{ textAlign: 'center' }}><button className="btn noprint" onClick={() => window.print()}>Print / Save as PDF</button></p>
+      <article className="cert">
+        <p className="cert-top">freeCourses</p>
+        <p>This certifies that</p>
+        <h1 className="cert-name">{c.name}</h1>
+        <p>has finished every lesson of</p>
+        <h2 className="cert-course">{c.course}</h2>
+        <p className="small">Issued {new Date(c.issued_at).toLocaleDateString()}. Certificate ID {c.id}</p>
+        <div className="seal-box" aria-hidden="true">
+          <i className="tail" /><i className="tail r" />
+          <div className="seal"><span>Course complete</span></div>
+        </div>
+      </article>
+      <p className="center noprint"><button className="key" onClick={() => window.print()}>Print or save as PDF</button></p>
     </>
   );
 }

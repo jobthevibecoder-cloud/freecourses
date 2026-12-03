@@ -1,27 +1,31 @@
-import { Link, Route, Routes } from 'react-router-dom';
-import { useAuth } from './auth.jsx';
+import { Link, Route, Routes } from 'react-router';
+import { useLearner } from './learner.jsx';
+import { avatar } from './fmt.js';
 import Home from './pages/Home.jsx';
+import ShelfPage from './pages/ShelfPage.jsx';
 import Course from './pages/Course.jsx';
-import Auth from './pages/Auth.jsx';
 import Dashboard from './pages/Dashboard.jsx';
+import Settings from './pages/Settings.jsx';
+import Leaderboard from './pages/Leaderboard.jsx';
+import Profile from './pages/Profile.jsx';
 import Certificate from './pages/Certificate.jsx';
 
 export default function App() {
-  const { user, logout } = useAuth();
+  const { me } = useLearner();
   return (
     <>
-      <header>
-        <div className="wrap">
-          <Link to="/" className="logo">free<b>Courses</b></Link>
-          {user ? (
+      <header className="desk-edge">
+        <div className="wrap nav">
+          <Link to="/" className="nameplate">freeCourses</Link>
+          <Link to="/leaderboard" className="paper-tag">Ranks</Link>
+          {me && (
             <>
-              <Link to="/dashboard">Dashboard</Link>
-              <button className="btn ghost" onClick={logout}>Log out</button>
-            </>
-          ) : (
-            <>
-              <Link to="/login">Log in</Link>
-              <Link to="/register" className="btn">Start free</Link>
+              <Link to="/dashboard" className="mini-cal" aria-label={`Your desk. ${me.streak.current} day streak, level ${me.level.level}`}>
+                <span aria-hidden="true">🔥</span><b>{me.streak.current}</b><small>Level {me.level.level}</small>
+              </Link>
+              <Link to="/settings" className="avatar" title="Your student card and settings" aria-label="Your student card and settings">
+                {avatar(me.profile.username)}
+              </Link>
             </>
           )}
         </div>
@@ -29,12 +33,14 @@ export default function App() {
       <main className="wrap">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/shelf/:slug" element={<ShelfPage />} />
           <Route path="/course/:slug" element={<Course />} />
-          <Route path="/login" element={<Auth mode="login" />} />
-          <Route path="/register" element={<Auth mode="register" />} />
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/settings" element={<Settings />} />
+          <Route path="/leaderboard" element={<Leaderboard />} />
+          <Route path="/u/:username" element={<Profile />} />
           <Route path="/certificate/:id" element={<Certificate />} />
-          <Route path="*" element={<p>Page not found.</p>} />
+          <Route path="*" element={<p>That page is not on the shelves. <Link to="/" className="plain-link">Back to the desk</Link></p>} />
         </Routes>
       </main>
     </>
